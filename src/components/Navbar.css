@@ -2,59 +2,60 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 15px 50px;
+  padding: 18px 50px;
   background: #fff;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
-  position: fixed;
-  top: 0;
-  width: 100%;
-  z-index: 100;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
 }
 
 .logo {
-  font-size: 22px;
+  font-size: 24px;
   font-weight: bold;
-  color: #333;
+  color: #2c3e50;
 }
+
 .logo span {
-  color: #6a5acd; /* lavender */
+  color: #27ae60;
 }
 
 .nav-links {
-  list-style: none;
   display: flex;
-  gap: 20px;
-}
-.nav-links li a {
-  text-decoration: none;
-  color: #333;
-  font-weight: 500;
-}
-.nav-links li a:hover {
-  color: #6a5acd;
+  gap: 25px;
+  list-style: none;
 }
 
-.nav-buttons .login-btn,
-.nav-buttons .signup-btn {
-  padding: 10px 20px;
-  margin-left: 10px;
-  border-radius: 10px;
-  font-weight: 600;
+.nav-links li a {
   text-decoration: none;
+  font-weight: 500;
+  color: #444;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #27ae60;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 10px;
 }
 
 .login-btn {
-  background: #ff6b6b;
-  color: #fff;
-}
-.login-btn:hover {
-  background: #e85c5c;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 20px;
+  background: #dfefff;
+  color: #2c3e50;
+  font-weight: 600;
+  cursor: pointer;
 }
 
 .signup-btn {
-  background: #6a5acd;
-  color: #fff;
-}
-.signup-btn:hover {
-  background: #5848c2;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 20px;
+  background: #ff6b6b;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
 }
